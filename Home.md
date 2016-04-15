@@ -19,7 +19,9 @@ Node is written in C++.  V8 is written C++.
 ##MODULE: 
 A reusable block of code whose existence dose not accidentally impact other code
 (JavaScript didn't have this before)
-
+Module should not only encapsulate the code but it should make sure that the code thats in the module doesn't accidentally
+or unintentionally affect rest of the code in the application.
+ 
 Node JS implements something called "COMMONJS MODULES"
 
 ##COMMONJS MODULES
